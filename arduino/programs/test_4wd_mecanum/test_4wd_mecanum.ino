@@ -21,7 +21,7 @@
 // Hardware description:
 //
 // Robot vehicle chassis with 4 DC motors and Mecanum wheels
-// 4 Cytron MD13s DC motor drivers (A to D) with Grove input
+// 4 Cytron MD13s DC motor drivers (A to D) with Grove inputs
 // Cytron RP2040 Maker Nano in Seeed Studio Grove Shield for Arduino Nano
 //
 // Cabling:
