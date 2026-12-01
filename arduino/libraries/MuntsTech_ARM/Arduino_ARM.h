@@ -93,10 +93,10 @@
 #define D23
 #define D24
 #define D25
-#define D26
-#define D27
-#define D28
-#define D29
+#define D26	26
+#define D27	27
+#define D28	28
+#define D29	29
 #endif
 #endif
 
