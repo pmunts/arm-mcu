@@ -18,6 +18,19 @@
 // ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 // POSSIBILITY OF SUCH DAMAGE.
 
+// Hardware description:
+//
+// Robot chassis with 4 DC motors and Mecanum wheels
+// 4 Cytron MD13s DC motor drivers (A to D) with Grove input
+// Cytron RP2040 Maker Nano in Seeed Studio Grove Shield for Arduino Nano
+//
+// Cabling:
+//
+// Grove Socket D2 to Motor Driver A (Front Left)
+// Grove Socket D4 to Motor Driver B (Front Right)
+// Grove Socket D6 to Motor Driver C (Rear Left)
+// Grove Socket A0 to Motor Driver D (Rear Right)
+
 #include <Arduino_ARM.h>
 #include <Motor-PWM1.h>
 
