@@ -21,6 +21,7 @@
 # POSSIBILITY OF SUCH DAMAGE.
 
 ARMSKETCHBOOK ?= $(HOME)/arm-mcu/arduino
+BOARDFAMILY   ?= RP2040
 BOARDNAME     ?= seeed_xiao_rp2040
 
 include $(ARMSKETCHBOOK)/libraries/MuntsTech_ARM/Arduino_ARM.mk
